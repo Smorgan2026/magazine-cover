@@ -1,0 +1,129 @@
+body {
+  background-color: #65686A;
+  user-select: none;
+}
+.cover {
+  width: 500px;
+  height: 600px;
+  background-image: url(https://i.postimg.cc/WzPfFJj1/10087812-ecc3-4414-bd3f-cf0d35f14c3e.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  position: relative;
+  margin: 0 auto;
+  color: whitesmoke;
+  filter: contrast(98%) saturate(191%) sepia(12%);
+}
+.top-info {
+  position: relative;
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 0px 0px 29px rgba(0,0,0,0.61);
+}
+.top-info h1, .top-info p {
+  margin: 0 0 0 10px;
+  padding: 0;
+}
+.top-info h1 {
+  font-size: 80px;
+  letter-spacing: 4px;
+  font-family: "Bodoni Moda", serif;
+}
+.top-info p:first-of-type {
+  letter-spacing: 4px;
+  position: absolute;
+  top: 95px; 
+}
+.top-info p:last-of-type {
+  position: absolute;
+  left: 410px;
+  bottom: 90px;
+  font-size: 80%
+}
+hr {
+  width: 50px;
+  height: 1px;
+  background-color: #E7D0B5;
+  border: none;
+  margin: 10px 0;
+
+}
+.main-text {
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+}
+.bold {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+}
+.spacing {
+  letter-spacing: 1.5px;
+}
+.big {
+  font-size: 30px;
+}
+.color-font {
+  color: #E7D0B5;
+}
+.underline {
+  text-decoration: underline;
+  font-style: italic;
+}
+.issue {
+  border: 1px solid #E7D0B5;
+  border-radius: 50%;
+  width: 65px;
+  height: 65px;
+  text-align: center;
+  font-size: 100%;
+  padding: 0;
+  margin: 0 10px 0 0;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.left-text {
+  position: absolute;
+  left: 10px;
+  top: 150px;
+  width: 140px;
+  text-align: left;
+}
+.left-text p {
+  margin: 13px 0;
+}
+.right-text {
+  position: absolute;
+  left: 380px;
+  top: 100px;
+  text-align: right;
+  width: 100px;
+}
+.right-text h2 {
+  margin-bottom: 25px;
+}
+.right-text p {
+  margin-bottom: 30px;
+}
+.bottom-info {
+  text-align: center;
+  position: absolute;
+  top: 460px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.bottom-info h3,.bottom-info p {
+  margin-bottom: 0;
+  padding: 0;
+}
+.bold-heading {
+  font-weight: 700;
+  font-size: 40px;
+}
+.bottom-info h3 {
+  font-family: "Bodoni Moda", serif;
+}
